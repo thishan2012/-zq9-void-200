@@ -185,11 +185,13 @@
         "rbnXDcDx2n4": "7dfSV6Z7SuCVp831ir3Qgs",
         "sfew1tenexM": "4K7kU8n0nj1PUNvkxOVwHD",
         "jIuHpmx1dxM": "2ItMwWfldauqUdPKFgs4Yd",
-        "vJPDX-xG5BI": "0vtqXNbEvSVrowo25knTBq"
+        "vJPDX-xG5BI": "0vtqXNbEvSVrowo25knTBq",
+        "hphT7GApBHU": "27ETPbNFLUYswnnNqhJeJk",
+        "wSyecAd8grM": "5aQqaD8UAvtUOytPNcfm1k"
       },
       "pending": null,
       "worked": {
-        "STRICT": 188,
+        "STRICT": 190,
         "LOOSE": 16,
         "SUFFIX": 6,
         "FIELD": 21,
@@ -228,7 +230,7 @@
         "TOPIC": 5
       },
       "matched": {
-        "STRICT": 171,
+        "STRICT": 173,
         "CHANNEL": 4,
         "FIELD": 3,
         "MANUAL": 1,
