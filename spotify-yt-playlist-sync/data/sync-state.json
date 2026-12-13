@@ -195,11 +195,14 @@
         "wLwdwnFHDbo": "1CcMClJW7MOhko5hSlX9pN",
         "deOlorbZ_sE": "3WEs3CWIlFTnqbStHJqujj",
         "VoA5lmBvJCM": "60AVJqYgyAlCckC6Nh2tgO",
-        "oCnFfuKhLMU": "6ykeNqdGiQ2FcrYv1SYvn7"
+        "oCnFfuKhLMU": "6ykeNqdGiQ2FcrYv1SYvn7",
+        "0q_UPsNytQo": "6KTjGK3ECeMrr6KmBtSPk8",
+        "Cl7F6Q81_Zk": "22SUcCm1m9xT6sAg2sU1fS",
+        "6QeAixSyB2Y": "13htyLzhiaHSIYBAM0dAOh"
       },
       "pending": null,
       "worked": {
-        "STRICT": 199,
+        "STRICT": 202,
         "LOOSE": 18,
         "SUFFIX": 6,
         "FIELD": 24,
@@ -238,7 +241,7 @@
         "TOPIC": 6
       },
       "matched": {
-        "STRICT": 180,
+        "STRICT": 183,
         "CHANNEL": 5,
         "FIELD": 3,
         "MANUAL": 1,
