@@ -205,12 +205,13 @@
         "TjMlXWoUyHg": "5DlcdIladcSlKCD6DRYlgx",
         "a1YwkyCtkno": "7qnjDKNPIVlcWO2Q8IHk6f",
         "3CGBi4XRP_w": "4Bdnjjt0CcD3TF8qaLOYOZ",
-        "ZeVkeecJInw": "0hErnfU85jPJJvwZKO35dL"
+        "ZeVkeecJInw": "0hErnfU85jPJJvwZKO35dL",
+        "rDnWElMmB6Q": "6L1CeWjw7orUuvjYB2IVZ2"
       },
       "pending": null,
       "worked": {
-        "STRICT": 211,
-        "LOOSE": 20,
+        "STRICT": 212,
+        "LOOSE": 21,
         "SUFFIX": 6,
         "FIELD": 30,
         "VARIANTS": 19,
@@ -255,7 +256,8 @@
         "FIELD": 3,
         "MANUAL": 1,
         "LOOSE": 2,
-        "DURATION": 2
+        "DURATION": 2,
+        "DETAIL": 1
       },
       "skipped": {
         "fmrsBXzj22Q": {
