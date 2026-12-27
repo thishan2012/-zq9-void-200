@@ -210,45 +210,45 @@
       },
       "pending": null,
       "worked": {
-        "STRICT": 212,
-        "LOOSE": 21,
+        "STRICT": 214,
+        "LOOSE": 23,
         "SUFFIX": 6,
-        "FIELD": 30,
-        "VARIANTS": 19,
+        "FIELD": 36,
+        "VARIANTS": 24,
         "DURVER": 4,
-        "SONGTAG": 49,
-        "DESCTEXT": 71,
-        "REVERSED": 33,
+        "SONGTAG": 64,
+        "DESCTEXT": 89,
+        "REVERSED": 39,
         "CHANNEL": 2,
-        "DETAIL": 10,
-        "BROKEN": 6,
-        "SLOWED": 1
+        "DETAIL": 12,
+        "BROKEN": 7,
+        "SLOWED": 2
       },
       "ran": {
-        "CHANNEL": 19,
+        "CHANNEL": 21,
         "SUFFIX": 3,
-        "DURATION": 14,
-        "ARTISTS": 12,
-        "ARTISTLESS": 12,
-        "EXACT": 12,
-        "WORDSET": 12,
-        "UPLOADER": 12,
-        "FIELD": 12,
-        "VARIANTS": 9,
-        "DURVER": 9,
+        "DURATION": 16,
+        "ARTISTS": 14,
+        "ARTISTLESS": 14,
+        "EXACT": 14,
+        "WORDSET": 14,
+        "UPLOADER": 14,
+        "FIELD": 14,
+        "VARIANTS": 11,
+        "DURVER": 11,
         "CLEANARTIST": 2,
-        "TITLEONLY": 9,
-        "SONGTAG": 9,
-        "DESCTEXT": 9,
-        "BROKEN": 9,
-        "ALBUM": 9,
-        "PART": 9,
-        "POPULAR": 9,
-        "TOPRESULT": 9,
-        "REVERSED": 13,
-        "SINGLE": 13,
-        "TOPIC": 8,
-        "SLOWED": 1
+        "TITLEONLY": 11,
+        "SONGTAG": 11,
+        "DESCTEXT": 11,
+        "BROKEN": 11,
+        "ALBUM": 11,
+        "PART": 11,
+        "POPULAR": 11,
+        "TOPRESULT": 11,
+        "REVERSED": 15,
+        "SINGLE": 15,
+        "TOPIC": 10,
+        "SLOWED": 2
       },
       "matched": {
         "STRICT": 190,
@@ -260,23 +260,24 @@
         "DETAIL": 1
       },
       "skipped": {
+        "jC4kpDsU1wE": {
+          "title": "MONTAGEM COZES ABECE (Vocal Remix, Slowed)",
+          "since": 14,
+          "at": "2026-12-27T09:58:40+00:00",
+          "channel": "Scythermane - Topic",
+          "retried": 14
+        },
         "fmrsBXzj22Q": {
           "title": "LOUCARA FUNK!",
           "since": 14,
-          "at": "2026-12-13T17:14:11+00:00",
+          "at": "2026-12-27T09:59:53+00:00",
           "channel": "Espato - Topic",
           "retried": 14
         },
         "dOcTxjnGZps": {
           "title": "Private video",
           "since": 14,
-          "at": "2026-12-13T17:14:14+00:00"
-        },
-        "jC4kpDsU1wE": {
-          "title": "MONTAGEM COZES ABECE (Vocal Remix, Slowed)",
-          "since": 14,
-          "at": "2026-12-16T21:15:26+00:00",
-          "channel": "Scythermane - Topic"
+          "at": "2026-12-27T09:59:53+00:00"
         }
       }
     }
